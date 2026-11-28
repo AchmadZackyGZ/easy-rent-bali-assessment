@@ -1,0 +1,16 @@
+SPEC.md
+
+node_modules/
+dist/
+
+.env
+.env.*
+
+# Logs & test artifacts
+*.log
+npm-debug.log*
+coverage/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
