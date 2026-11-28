@@ -1,0 +1,284 @@
+{
+  "reconciliation_id": "rec_kuta_3b0e5d8d",
+  "generated_at": "2026-11-28T16:07:56.377Z",
+  "incident_context": "The Kuta Sunset Outage — Peak Turnover 18:30 WITA",
+  "gateway_id": "gw_kuta_01",
+  "summary": {
+    "total_vehicles": 8,
+    "healthy_vehicles": 2,
+    "flagged_incidents": 6,
+    "delivered_alerts": 6,
+    "dead_letter_alerts": 0,
+    "by_tag": {
+      "CRITICAL_SECURITY_ALERT": 2,
+      "OFFLINE_TELEMETRY_DROP": 1,
+      "MAINTENANCE_REQUIRED": 3
+    }
+  },
+  "healthy_device_ids": [
+    "iot_car_01",
+    "iot_car_07"
+  ],
+  "dispatched_incidents": [
+    {
+      "alert": {
+        "alert_id": "alt_3fb54533",
+        "generated_at": "2026-11-28T16:07:55.671Z",
+        "gateway_id": "gw_kuta_01",
+        "device_id": "iot_car_02",
+        "plate": "DK 5678 CD",
+        "model": "Mitsubishi Xpander",
+        "severity": "P1_CRITICAL",
+        "tags": [
+          "CRITICAL_SECURITY_ALERT"
+        ],
+        "reasons": [
+          "Available vehicle moving at 52 km/h (unauthorized movement / potential theft)"
+        ],
+        "recommended_action": "Trigger immediate security escalation, verify GPS track, and contact Kuta Hub fleet ops / immobilizer protocol.",
+        "telemetry_snapshot": {
+          "status": "available",
+          "current_speed_kmh": 52,
+          "zone": "KUTA_HUB",
+          "battery_voltage": 12.8,
+          "fuel_percent": 82,
+          "last_ping_seconds_ago": 20
+        }
+      },
+      "delivery_status": "DELIVERED",
+      "total_attempts": 3,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "timestamp": "2026-11-28T16:07:55.672Z",
+          "status": "FAILED",
+          "error": "ETIMEDOUT: Simulated WAN2 cellular packet drop (18% loss) dispatching iot_car_02",
+          "backoff_delay_ms": 64
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2026-11-28T16:07:55.738Z",
+          "status": "FAILED",
+          "error": "ETIMEDOUT: Simulated WAN2 cellular packet drop (18% loss) dispatching iot_car_02",
+          "backoff_delay_ms": 109
+        },
+        {
+          "attempt": 3,
+          "timestamp": "2026-11-28T16:07:55.848Z",
+          "status": "DELIVERED"
+        }
+      ]
+    },
+    {
+      "alert": {
+        "alert_id": "alt_08aa8a3f",
+        "generated_at": "2026-11-28T16:07:55.849Z",
+        "gateway_id": "gw_kuta_01",
+        "device_id": "iot_car_03",
+        "plate": "DK 9012 EF",
+        "model": "Toyota Innova Zenix",
+        "severity": "P3_WARNING",
+        "tags": [
+          "MAINTENANCE_REQUIRED"
+        ],
+        "reasons": [
+          "Critical low battery voltage (11.2V < 11.5V threshold)"
+        ],
+        "recommended_action": "Place vehicle on yard maintenance hold; dispatch technician for battery inspection/charging and refueling before next handover.",
+        "telemetry_snapshot": {
+          "status": "rented",
+          "current_speed_kmh": 0,
+          "zone": "ULUWATU",
+          "battery_voltage": 11.2,
+          "fuel_percent": 45,
+          "last_ping_seconds_ago": 55
+        }
+      },
+      "delivery_status": "DELIVERED",
+      "total_attempts": 2,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "timestamp": "2026-11-28T16:07:55.849Z",
+          "status": "FAILED",
+          "error": "ETIMEDOUT: Simulated WAN2 cellular packet drop (18% loss) dispatching iot_car_03",
+          "backoff_delay_ms": 82
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2026-11-28T16:07:55.941Z",
+          "status": "DELIVERED"
+        }
+      ]
+    },
+    {
+      "alert": {
+        "alert_id": "alt_392f40f8",
+        "generated_at": "2026-11-28T16:07:55.942Z",
+        "gateway_id": "gw_kuta_01",
+        "device_id": "iot_car_04",
+        "plate": "DK 3456 GH",
+        "model": "Suzuki Ertiga",
+        "severity": "P3_WARNING",
+        "tags": [
+          "MAINTENANCE_REQUIRED"
+        ],
+        "reasons": [
+          "Critical low fuel level (9% < 15% threshold)"
+        ],
+        "recommended_action": "Place vehicle on yard maintenance hold; dispatch technician for battery inspection/charging and refueling before next handover.",
+        "telemetry_snapshot": {
+          "status": "rented",
+          "current_speed_kmh": 0,
+          "zone": "SANUR",
+          "battery_voltage": 12.4,
+          "fuel_percent": 9,
+          "last_ping_seconds_ago": 110
+        }
+      },
+      "delivery_status": "DELIVERED",
+      "total_attempts": 1,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "timestamp": "2026-11-28T16:07:55.942Z",
+          "status": "DELIVERED"
+        }
+      ]
+    },
+    {
+      "alert": {
+        "alert_id": "alt_53ef75ea",
+        "generated_at": "2026-11-28T16:07:55.943Z",
+        "gateway_id": "gw_kuta_01",
+        "device_id": "iot_car_05",
+        "plate": "DK 7890 IJ",
+        "model": "Toyota Fortuner",
+        "severity": "P1_CRITICAL",
+        "tags": [
+          "CRITICAL_SECURITY_ALERT"
+        ],
+        "reasons": [
+          "Vehicle entered restricted geofence zone 'RESTRICTED_OFFROAD_BATUKARU'"
+        ],
+        "recommended_action": "Trigger immediate security escalation, verify GPS track, and contact Kuta Hub fleet ops / immobilizer protocol.",
+        "telemetry_snapshot": {
+          "status": "rented",
+          "current_speed_kmh": 60,
+          "zone": "RESTRICTED_OFFROAD_BATUKARU",
+          "battery_voltage": 12.9,
+          "fuel_percent": 54,
+          "last_ping_seconds_ago": 80
+        }
+      },
+      "delivery_status": "DELIVERED",
+      "total_attempts": 3,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "timestamp": "2026-11-28T16:07:55.943Z",
+          "status": "FAILED",
+          "error": "ETIMEDOUT: Simulated WAN2 cellular packet drop (18% loss) dispatching iot_car_05",
+          "backoff_delay_ms": 78
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2026-11-28T16:07:56.035Z",
+          "status": "FAILED",
+          "error": "ETIMEDOUT: Simulated WAN2 cellular packet drop (18% loss) dispatching iot_car_05",
+          "backoff_delay_ms": 160
+        },
+        {
+          "attempt": 3,
+          "timestamp": "2026-11-28T16:07:56.205Z",
+          "status": "DELIVERED"
+        }
+      ]
+    },
+    {
+      "alert": {
+        "alert_id": "alt_17eb1e72",
+        "generated_at": "2026-11-28T16:07:56.206Z",
+        "gateway_id": "gw_kuta_01",
+        "device_id": "iot_car_06",
+        "plate": "DK 2345 KL",
+        "model": "Toyota Raize",
+        "severity": "P2_HIGH",
+        "tags": [
+          "OFFLINE_TELEMETRY_DROP"
+        ],
+        "reasons": [
+          "Active rented vehicle silent for 1320s (22.0 mins > 15 mins threshold)"
+        ],
+        "recommended_action": "Audit gateway gw_kuta_01 connectivity, query last cellular tower ping, and contact renter to confirm vehicle return.",
+        "telemetry_snapshot": {
+          "status": "rented",
+          "current_speed_kmh": 0,
+          "zone": "KUTA_HUB",
+          "battery_voltage": 12.5,
+          "fuel_percent": 88,
+          "last_ping_seconds_ago": 1320
+        }
+      },
+      "delivery_status": "DELIVERED",
+      "total_attempts": 2,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "timestamp": "2026-11-28T16:07:56.206Z",
+          "status": "FAILED",
+          "error": "ETIMEDOUT: Simulated WAN2 cellular packet drop (18% loss) dispatching iot_car_06",
+          "backoff_delay_ms": 88
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2026-11-28T16:07:56.299Z",
+          "status": "DELIVERED"
+        }
+      ]
+    },
+    {
+      "alert": {
+        "alert_id": "alt_6aeffbdb",
+        "generated_at": "2026-11-28T16:07:56.300Z",
+        "gateway_id": "gw_kuta_01",
+        "device_id": "iot_car_08",
+        "plate": "DK 4567 OP",
+        "model": "Honda Brio",
+        "severity": "P3_WARNING",
+        "tags": [
+          "MAINTENANCE_REQUIRED"
+        ],
+        "reasons": [
+          "Critical low battery voltage (11.3V < 11.5V threshold)",
+          "Critical low fuel level (11% < 15% threshold)"
+        ],
+        "recommended_action": "Place vehicle on yard maintenance hold; dispatch technician for battery inspection/charging and refueling before next handover.",
+        "telemetry_snapshot": {
+          "status": "available",
+          "current_speed_kmh": 0,
+          "zone": "KUTA_HUB",
+          "battery_voltage": 11.3,
+          "fuel_percent": 11,
+          "last_ping_seconds_ago": 15
+        }
+      },
+      "delivery_status": "DELIVERED",
+      "total_attempts": 2,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "timestamp": "2026-11-28T16:07:56.300Z",
+          "status": "FAILED",
+          "error": "ETIMEDOUT: Simulated WAN2 cellular packet drop (18% loss) dispatching iot_car_08",
+          "backoff_delay_ms": 68
+        },
+        {
+          "attempt": 2,
+          "timestamp": "2026-11-28T16:07:56.377Z",
+          "status": "DELIVERED"
+        }
+      ]
+    }
+  ]
+}
