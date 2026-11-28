@@ -1,6 +1,6 @@
 {
-  "reconciliation_id": "rec_kuta_3b0e5d8d",
-  "generated_at": "2026-11-28T16:07:56.377Z",
+  "reconciliation_id": "rec_kuta_b60593e8",
+  "generated_at": "2026-11-28T16:26:48.419Z",
   "incident_context": "The Kuta Sunset Outage — Peak Turnover 18:30 WITA",
   "gateway_id": "gw_kuta_01",
   "summary": {
@@ -22,8 +22,8 @@
   "dispatched_incidents": [
     {
       "alert": {
-        "alert_id": "alt_3fb54533",
-        "generated_at": "2026-11-28T16:07:55.671Z",
+        "alert_id": "alt_be24ea40",
+        "generated_at": "2026-11-28T16:26:47.635Z",
         "gateway_id": "gw_kuta_01",
         "device_id": "iot_car_02",
         "plate": "DK 5678 CD",
@@ -50,29 +50,29 @@
       "attempt_logs": [
         {
           "attempt": 1,
-          "timestamp": "2026-11-28T16:07:55.672Z",
+          "timestamp": "2026-11-28T16:26:47.636Z",
           "status": "FAILED",
           "error": "ETIMEDOUT: Simulated WAN2 cellular packet drop (18% loss) dispatching iot_car_02",
-          "backoff_delay_ms": 64
+          "backoff_delay_ms": 93
         },
         {
           "attempt": 2,
-          "timestamp": "2026-11-28T16:07:55.738Z",
+          "timestamp": "2026-11-28T16:26:47.736Z",
           "status": "FAILED",
           "error": "ETIMEDOUT: Simulated WAN2 cellular packet drop (18% loss) dispatching iot_car_02",
-          "backoff_delay_ms": 109
+          "backoff_delay_ms": 100
         },
         {
           "attempt": 3,
-          "timestamp": "2026-11-28T16:07:55.848Z",
+          "timestamp": "2026-11-28T16:26:47.843Z",
           "status": "DELIVERED"
         }
       ]
     },
     {
       "alert": {
-        "alert_id": "alt_08aa8a3f",
-        "generated_at": "2026-11-28T16:07:55.849Z",
+        "alert_id": "alt_c72bd009",
+        "generated_at": "2026-11-28T16:26:47.844Z",
         "gateway_id": "gw_kuta_01",
         "device_id": "iot_car_03",
         "plate": "DK 9012 EF",
@@ -99,22 +99,22 @@
       "attempt_logs": [
         {
           "attempt": 1,
-          "timestamp": "2026-11-28T16:07:55.849Z",
+          "timestamp": "2026-11-28T16:26:47.844Z",
           "status": "FAILED",
           "error": "ETIMEDOUT: Simulated WAN2 cellular packet drop (18% loss) dispatching iot_car_03",
-          "backoff_delay_ms": 82
+          "backoff_delay_ms": 79
         },
         {
           "attempt": 2,
-          "timestamp": "2026-11-28T16:07:55.941Z",
+          "timestamp": "2026-11-28T16:26:47.936Z",
           "status": "DELIVERED"
         }
       ]
     },
     {
       "alert": {
-        "alert_id": "alt_392f40f8",
-        "generated_at": "2026-11-28T16:07:55.942Z",
+        "alert_id": "alt_a388de59",
+        "generated_at": "2026-11-28T16:26:47.937Z",
         "gateway_id": "gw_kuta_01",
         "device_id": "iot_car_04",
         "plate": "DK 3456 GH",
@@ -141,15 +141,15 @@
       "attempt_logs": [
         {
           "attempt": 1,
-          "timestamp": "2026-11-28T16:07:55.942Z",
+          "timestamp": "2026-11-28T16:26:47.937Z",
           "status": "DELIVERED"
         }
       ]
     },
     {
       "alert": {
-        "alert_id": "alt_53ef75ea",
-        "generated_at": "2026-11-28T16:07:55.943Z",
+        "alert_id": "alt_1c21862e",
+        "generated_at": "2026-11-28T16:26:47.943Z",
         "gateway_id": "gw_kuta_01",
         "device_id": "iot_car_05",
         "plate": "DK 7890 IJ",
@@ -176,29 +176,29 @@
       "attempt_logs": [
         {
           "attempt": 1,
-          "timestamp": "2026-11-28T16:07:55.943Z",
+          "timestamp": "2026-11-28T16:26:47.943Z",
           "status": "FAILED",
           "error": "ETIMEDOUT: Simulated WAN2 cellular packet drop (18% loss) dispatching iot_car_05",
-          "backoff_delay_ms": 78
+          "backoff_delay_ms": 98
         },
         {
           "attempt": 2,
-          "timestamp": "2026-11-28T16:07:56.035Z",
+          "timestamp": "2026-11-28T16:26:48.046Z",
           "status": "FAILED",
           "error": "ETIMEDOUT: Simulated WAN2 cellular packet drop (18% loss) dispatching iot_car_05",
-          "backoff_delay_ms": 160
+          "backoff_delay_ms": 176
         },
         {
           "attempt": 3,
-          "timestamp": "2026-11-28T16:07:56.205Z",
+          "timestamp": "2026-11-28T16:26:48.233Z",
           "status": "DELIVERED"
         }
       ]
     },
     {
       "alert": {
-        "alert_id": "alt_17eb1e72",
-        "generated_at": "2026-11-28T16:07:56.206Z",
+        "alert_id": "alt_18fa023b",
+        "generated_at": "2026-11-28T16:26:48.234Z",
         "gateway_id": "gw_kuta_01",
         "device_id": "iot_car_06",
         "plate": "DK 2345 KL",
@@ -225,22 +225,22 @@
       "attempt_logs": [
         {
           "attempt": 1,
-          "timestamp": "2026-11-28T16:07:56.206Z",
+          "timestamp": "2026-11-28T16:26:48.234Z",
           "status": "FAILED",
           "error": "ETIMEDOUT: Simulated WAN2 cellular packet drop (18% loss) dispatching iot_car_06",
-          "backoff_delay_ms": 88
+          "backoff_delay_ms": 73
         },
         {
           "attempt": 2,
-          "timestamp": "2026-11-28T16:07:56.299Z",
+          "timestamp": "2026-11-28T16:26:48.311Z",
           "status": "DELIVERED"
         }
       ]
     },
     {
       "alert": {
-        "alert_id": "alt_6aeffbdb",
-        "generated_at": "2026-11-28T16:07:56.300Z",
+        "alert_id": "alt_b423adc1",
+        "generated_at": "2026-11-28T16:26:48.311Z",
         "gateway_id": "gw_kuta_01",
         "device_id": "iot_car_08",
         "plate": "DK 4567 OP",
@@ -268,14 +268,14 @@
       "attempt_logs": [
         {
           "attempt": 1,
-          "timestamp": "2026-11-28T16:07:56.300Z",
+          "timestamp": "2026-11-28T16:26:48.311Z",
           "status": "FAILED",
           "error": "ETIMEDOUT: Simulated WAN2 cellular packet drop (18% loss) dispatching iot_car_08",
-          "backoff_delay_ms": 68
+          "backoff_delay_ms": 92
         },
         {
           "attempt": 2,
-          "timestamp": "2026-11-28T16:07:56.377Z",
+          "timestamp": "2026-11-28T16:26:48.418Z",
           "status": "DELIVERED"
         }
       ]
